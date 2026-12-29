@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Creator dashboard · Outmind Assistant</title><link href="style.css" rel="stylesheet"><link href="avatar.png" rel="icon">
+<style>body{max-width:970px}main{margin-top:24px}button{background:#8deed8;font:inherit;font-weight:680;color:#101221;padding:12px 22px;border-radius:12px;cursor:pointer;border:0}button:disabled{opacity:.5;cursor:default}h1{font-size:2.15rem}section{margin:22px 0;padding:22px 28px}h2{margin:10px 0}p{margin:12px 0 18px}#status{color:#ffca92}#title{display:block;margin:12px 0 20px}small{letter-spacing:.12em}header{padding:18px 0}</style>
+<script defer src="dashboard.js"></script></head>
+<body><header><a href="./">OUTMIND STUDIO</a><nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main><div class="hero"><img src="avatar.png" width="72" height="72" alt=""><div><small>CREATOR DASHBOARD · SANDBOX</small><h1>Outmind Assistant</h1></div></div>
+<section id="login"><small>01 / CREATOR ACCESS</small><h2>Connect @andi.suryawann</h2>
+<p>Sign in with TikTok to confirm your display name and read your public videos. Outmind Assistant cannot publish or edit videos.</p>
+<button disabled id="connect">Continue with TikTok</button></section>
+<section id="feed" hidden><small>02 / PUBLIC VIDEOS</small><h2 id="name"></h2>
+<p id="count"></p><a id="title" target="_blank" rel="noreferrer"></a>
+<button id="send">Send private Discord preview</button></section>
+<section id="receipt" hidden><small>03 / DISCORD</small><h2>Preview delivered to #moderator-only</h2><p id="posted"></p>
+<a id="message" rel="noreferrer">View message in Discord</a></section>
+<p id="status" role="status">This dashboard requires a paired Outmind operator session.</p>
+<strong>How alerts work</strong><p>Only the creator connects TikTok. Discord members can choose TikTok Notify for new uploads in #tiktok. This sandbox sends one private staff preview without mentions.</p>
+</main></body></html>
